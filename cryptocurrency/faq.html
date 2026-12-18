@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="preheader">
+      <div class="container">
+        <div class="preheader__inner">
+          <div class="preheader__leftside">
+            <p class="preheader__name">
+              Coins:
+              <a class="preheader__quan" href="#">
+                15742
+              </a>
+            </p>
+            <p class="preheader__name">
+              Exchanges:
+              <a class="preheader__quan" href="#">
+                433
+              </a>
+            </p>
+            <p class="preheader__name">
+              Market Cap:
+              <a class="preheader__quan" href="#">
+                $1,114,694,898,116
+              </a>
+            </p>
+            <p class="preheader__name">
+              24h Vol:
+              <a class="preheader__quan" href="#">
+                $182,984,472,935
+              </a>
+            </p>
+            <p class="preheader__name">
+              Dominance:
+              <a class="preheader__quan" href="#">
+                BTC 39.5% ETH 17.6%
+              </a>
+            </p>
+            <p class="preheader__name">
+              ETH Gas:
+              <a class="preheader__quan" href="#">
+                16 Gwei
+              </a>
+            </p>
+          </div>
+          <div class="preheader__rightside">
+            <div class="header__rightside header__rightside--dn">
+              <div class="header__search-inner">
+                <input class="header__search" type="text" placeholder="Search...">
+              </div>
+              <button class="header__option">
+                <img src="images/option.svg" alt="">
+              </button>
+            </div>
+            <div class="preheader__options">
+              <div class="preheader__lang preheader__settings-button">
+                En
+                <ul class="preheader__sublist">
+                  <li class="preheader__subitem">
+                    <a class="preheader__sublink" href="#">
+                      UA
+                    </a>
+                  </li>
+                  <li class="preheader__subitem">
+                    <a class="preheader__sublink" href="#">
+                      ESP
+                    </a>
+                  </li>
+                  <li class="preheader__subitem">
+                    <a class="preheader__sublink" href="#">
+                      FRA
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="preheader__fiat preheader__settings-button">
+                USD
+                <ul class="preheader__sublist">
+                  <li class="preheader__subitem">
+                    <button class="preheader__sublink">
+                      EUR
+                    </button>
+                  </li>
+                  <li class="preheader__subitem">
+                    <button class="preheader__sublink">
+                      UAH
+                    </button>
+                  </li>
+                </ul>
+              </div>
+              <button class="preheader__mode" onclick="toggleDarkMode()">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M0 4.87458C0 2.74056 1.31153 0.8066 3.24549 0.0508005C3.49001 -0.0381171 3.66785 -0.0158877 3.80123 0.161947C3.91237 0.317553 3.91237 0.517618 3.75677 0.717682C1.95619 3.27406 3.26772 6.74185 6.31315 7.45319C7.1134 7.63102 7.91366 7.58656 8.69169 7.31981C8.98067 7.23089 9.15851 7.25312 9.29188 7.43096C9.40303 7.60879 9.3808 7.80886 9.20297 8.00892C7.80252 9.67612 6.02416 10.343 3.9346 9.83173C1.84504 9.32045 0.555735 7.92 0.0889176 5.78598C0.0666882 5.65261 0.0444588 5.51923 0.0222294 5.38585C0.0222294 5.20802 0 5.03018 0 4.87458Z"
+                    fill="#474D5B" />
+                </svg>
+              </button>
+            </div>
+            <div class="preheader__buttons">
+              <button class="preheader__button open-popup--log">
+                Log In
+              </button>
+              <button class="preheader__button preheader__button--active open-popup--reg">
+                Sign Up
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <div class="header__leftside">
+            <a class="logo" href="/">
+              <img src="images/logo.svg" alt="">
+            </a>
+            <nav class="header__nav">
+              <ul class="header__list">
+                <li class="header__item header__item--active header__item--nav">
+                  <a class="header__list-text" href="/">Cryptocurrencies</a>
+                  <ul class="header__sublist">
+                    <li class="header__subitem header__subitem--dn">
+                      <a href="/">Cryptocurrencies</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="market.html">Market capitalization</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="trade.html">Trade volume</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="fear.html">Crypto Fear & Greed I..</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="heat.html">Crypto Heatmap</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="#">Converter</a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="header__item header__item--nav">
+                  <a class="header__list-text" href="exchanges.html">Exchanges</a>
+                  <ul class="header__sublist">
+                    <li class="header__subitem header__subitem--dn">
+                      <a href="exchanges.html">Exchanges</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="exchanges.html">Spot</a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="header__item">
+                  <a class="header__list-text" href="spotlight.html">Spotlight</a>
+                </li>
+                <li class="header__item header__item--nav">
+                  <a class="header__list-text" href="pricing.html">Pricing</a>
+                  <ul class="header__sublist">
+                    <li class="header__subitem header__subitem--dn">
+                      <a href="pricing.html">Pricing</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="pricing.html">Free</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="pricing.html">Free +</a>
+                    </li>
+                    <li class="header__subitem">
+                      <a href="pricing.html">Premium</a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="header__item">
+                  <a class="header__list-text" href="academy.html">Academy</a>
+                </li>
+                <li class="header__item">
+                  <a class="header__list-text" href="#">Blog</a>
+                </li>
+                <li class="header__item">
+                  <a class="header__list-text" href="contacts.html">Contacts</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div class="header__rightside header__rightside--or">
+            <div class="header__search-inner">
+              <input class="header__search" type="text" placeholder="Search...">
+            </div>
+            <button class="header__option">
+              <img src="images/option.svg" alt="">
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="promo">
+        <div class="container">
+          <div class="promo__top">
+            <div class="promo__top-box">
+              <h1 class="title">
+                Today's Cryptocurrency Prices by CGT
+              </h1>
+              <p class="promo__top-text">
+                The global crypto market cap is $940.07B, a <span><img src="images/red-arrow.svg" alt=""> 0.02%</span>
+                decrease over the last day. <a href="#">Read More.</a>
+              </p>
+            </div>
+            <div class="promo__top-rightside">
+              <p class="promo__top-rightside--text">Highlights</p>
+              <label class="promo__top-switch">
+                <input type="checkbox" checked>
+                <span class="promo__top-switch--style"></span>
+              </label>
+            </div>
+          </div>
+          <div class="promo__bottom">
+            <div class="promo__bottom-inner">
+              <div class="promo__bottom-descr">
+                <div class="promo__bottom-descr--box promo__bottom-descr--box--top">
+                  <img src="images/bitcoin.svg" alt="">
+                  <h2 class="promo__bottom-title">
+                    Fear & Greed Index
+                  </h2>
+                </div>
+                <a class="more" href="fear.html">
+                  see more
+                </a>
+              </div>
+              <div class="promo__bottom-box">
+                <div class="promo__bottom-fear">
+                  <p class="promo__bottom-text">
+                    Now: <br>
+                    <span>Fear</span>
+                  </p>
+                  <div class="promo__bottom-img__box">
+                    <p class="promo__bottom-quan">
+                      25.35
+                    </p>
+                    <svg class="promo__bottom-img" id="gauge" width="221" height="125"></svg>
+                  </div>
+                </div>
+                <ul class="promo__bottom-list">
+                  <li class="promo__bottom-item">
+                    <p class="promo__bottom-item__num">0</p>
+                    <p class="promo__bottom-item__name">Extreme Fear</p>
+                  </li>
+                  <li class="promo__bottom-item">
+                    <p class="promo__bottom-item__num">25</p>
+                    <p class="promo__bottom-item__name">Fear</p>
+                  </li>
+                  <li class="promo__bottom-item">
+                    <p class="promo__bottom-item__num">50</p>
+                    <p class="promo__bottom-item__name">Neutral</p>
+                  </li>
+                  <li class="promo__bottom-item">
+                    <p class="promo__bottom-item__num">75</p>
+                    <p class="promo__bottom-item__name">Greed</p>
+                  </li>
+                  <li class="promo__bottom-item">
+                    <p class="promo__bottom-item__num">100</p>
+                    <p class="promo__bottom-item__name">Extreme Greed</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="promo__block-inner">
+              <div class="promo__block">
+                <div class="promo__bottom-descr">
+                  <div class="promo__bottom-descr--box">
+                    <img src="images/gain.svg" alt="">
+                    <h2 class="promo__bottom-title">
+                      Gainners Today
+                    </h2>
+                  </div>
+                  <a class="more" href="gain.html">
+                    see more
+                  </a>
+                </div>
+                <div class="promo__block-wrapper">
+                  <table class="promo__block-list">
+                    <tbody>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-1.svg" alt="">
+                          <p class="promo__block-text">
+                            BabyTigerG
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          BABYTIGER
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--green">
+                          529.41%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-2.svg" alt="">
+                          <p class="promo__block-text">
+                            Taler
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          TLR
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--green">
+                          498.90%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-3.svg" alt="">
+                          <p class="promo__block-text">
+                            CloneX
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          CLONEX
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--green">
+                          484.54%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-4.svg" alt="">
+                          <p class="promo__block-text">
+                            Carboneum
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          C8
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--green">
+                          498.90%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-5.svg" alt="">
+                          <p class="promo__block-text">
+                            DoggyStyle Coin
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          DSC
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--green">
+                          484.54%
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="promo__block">
+                <div class="promo__bottom-descr">
+                  <div class="promo__bottom-descr--box">
+                    <img src="images/lose.svg" alt="">
+                    <h2 class="promo__bottom-title">
+                      Losers Today
+                    </h2>
+                  </div>
+                  <a class="more" href="lose.html">
+                    see more
+                  </a>
+                </div>
+                <div class="promo__block-wrapper">
+                  <table class="promo__block-list">
+                    <tbody>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-1.svg" alt="">
+                          <p class="promo__block-text">
+                            BabyTigerG
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          BABYTIGER
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--red">
+                          529.41%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-2.svg" alt="">
+                          <p class="promo__block-text">
+                            Taler
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          TLR
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--red">
+                          498.90%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-3.svg" alt="">
+                          <p class="promo__block-text">
+                            CloneX
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          CLONEX
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--red">
+                          484.54%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-4.svg" alt="">
+                          <p class="promo__block-text">
+                            Carboneum
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          C8
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--red">
+                          498.90%
+                        </td>
+                      </tr>
+                      <tr class="promo__block-item">
+                        <td class="promo__block-box">
+                          <img src="images/promo-5.svg" alt="">
+                          <p class="promo__block-text">
+                            DoggyStyle Coin
+                          </p>
+                        </td>
+                        <td class="promo__block-name">
+                          DSC
+                        </td>
+                        <td class="promo__block-interest promo__block-interest--red">
+                          484.54%
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="faq">
+        <div class="container">
+          <h1 class="faq__title">
+            FAQ
+          </h1>
+          <div class="faq__accordion">
+            <div class="faq__accordion-item faq__accordion-item--active">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+            <div class="faq__accordion-item">
+              <button class="faq__accordion-button">
+                <p>How to buy premium?</p>
+                <img src="images/faq-arrow.svg" alt="">
+              </button>
+              <div class="faq__accordion-content">
+                It can be bought with many payment methods, for example, as well as with any cryptocurrency, through any
+                network. As
+                well as with a PayPal card and many other payment methods. You can contact us in the contacts for a
+                payment method.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="news news--active news--dn">
+        <div class="container__fluid container__fluid-news">
+          <div class="container">
+            <div class="news__inner">
+              <a class="news__block" href="#">
+                <img src="images/news-1.svg" alt="">
+                <p class="news__block-subtitle">
+                  Crypto Deep Dive
+                </p>
+                <h6 class="news__block-title">
+                  Nanjing University Sets Up One of the First Metaverse Majors in China
+                </h6>
+              </a>
+              <a class="news__block" href="#">
+                <img src="images/news-2.svg" alt="">
+                <p class="news__block-subtitle">
+                  Crypto Espresso
+                </p>
+                <h6 class="news__block-title">
+                  Price analysis 9/30: SPX, DXY, BTC, ETH, BNB, XRP, ADA, SOL, DOGE, DOT
+                </h6>
+              </a>
+              <a class="news__block" href="#">
+                <img src="images/news-3.svg" alt="">
+                <p class="news__block-subtitle">
+                  Self Reporting
+                </p>
+                <h6 class="news__block-title">
+                  So what if Bitcoin price keeps falling! Here is why it’s time to start paying attention
+                </h6>
+              </a>
+              <a class="news__block" href="#">
+                <img src="images/news-4.svg" alt="">
+                <p class="news__block-subtitle">
+                  Collect Your Diamond
+                </p>
+                <h6 class="news__block-title">
+                  Microstrategy Is Seeking a Full-Time Lightning Network Engineer to Build a SaaS Platform
+                </h6>
+              </a>
+              <a class="news__block news__block--dn" href="#">
+                <img src="images/news-5.svg" alt="">
+                <p class="news__block-subtitle">
+                  Crypto Deep Dive
+                </p>
+                <h6 class="news__block-title">
+                  Ethereum Price Prediction as Bulls Hold ETH Above $1,500 – Here's Where ETH is Heading Next
+                </h6>
+              </a>
+              <a class="news__block news__block--dn" href="#">
+                <img src="images/news-6.svg" alt="">
+                <p class="news__block-subtitle">
+                  Crypto Espresso
+                </p>
+                <h6 class="news__block-title">
+                  Does Bitcoin's Weekly Death Cross Pattern Call for Caution?
+                </h6>
+              </a>
+              <a class="news__block news__block--dn" href="#">
+                <img src="images/news-7.svg" alt="">
+                <p class="news__block-subtitle">
+                  Self Reporting
+                </p>
+                <h6 class="news__block-title">
+                  Cosmos Hub Takes Action Against ATOM AirDrop Scam
+                </h6>
+              </a>
+              <a class="news__block news__block--dn" href="#">
+                <img src="images/news-8.svg" alt="">
+                <p class="news__block-subtitle">
+                  Collect Your Diamond
+                </p>
+                <h6 class="news__block-title">
+                  What To Expect From BTC, ETH and MATIC in the Coming Week
+                </h6>
+              </a>
+            </div>
+            <div class="news__link-inner">
+              <button class="news__link">See more</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__pretop">
+        <div class="container">
+          <div class="footer__pretop-inner">
+            <p class="footer__pretop-text">
+              Find out how we work by clicking here. <a href="#">Read More.</a>
+            </p>
+            <a id="button" class="button-2">
+              <img src="images/arrow-up.svg" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__top">
+        <div class="container">
+          <div class="footer__top-inner">
+            <img class="footer__top-img" src="images/warn.svg" alt="">
+            <p class="footer__top-text">
+              Everything on this page is for informational purposes only and cannot be used as a basis for making
+              important decisions
+              or as direct advice. Direct investment advice. <br>
+              Direct investment advice.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__main">
+        <div class="container__fluid container__fluid-footer">
+          <div class="container">
+            <div class="footer__inner">
+              <div class="footer__descr">
+                <p class="footer__text footer__text-mb0">
+                  CryptoGlobalTrend is a cryptocurrency data aggregator. <br>We offer crypto price & on-chain analysis,
+                  charts and social
+                  media analysis.
+                </p>
+                <p class="footer__text">
+                  News: Cryptocurrency, Security, Staking, Free Airdrops, Crypto Lifehacks, Crypto Affiliate Programs
+                  <br>The
+                  Trend is your Friend!
+                </p>
+                <div class="footer__descr-box">
+                  <a class="footer__link" href="/">
+                    <img src="images/logo-short.svg" alt="">
+                  </a>
+                  <ul class="footer__social">
+                    <li class="footer__social-item">
+                      <a class="footer__social-link" href="#">
+                        <img src="images/twitter.svg" alt="">
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <ul class="footer__nav">
+                <li class="footer__nav-item">
+                  <h5 class="footer__nav-title">
+                    CryptoGlobalTrend
+                  </h5>
+                  <a class="footer__nav-link" href="about.html">
+                    About Us
+                  </a>
+                  <a class="footer__nav-link" href="team.html">
+                    Team
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    Crypto Screener
+                  </a>
+                  <a class="footer__nav-link" href="heat.html">
+                    Crypto Heatmap
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    DISCLAIMER
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    Privacy Policy
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    Terms of Use
+                  </a>
+                </li>
+                <li class="footer__nav-item">
+                  <h5 class="footer__nav-title">
+                    Contact us
+                  </h5>
+                  <a class="footer__nav-link" href="contacts.html">
+                    Contact
+                  </a>
+                  <a class="footer__nav-link" href="feedback.html">
+                    Feedback
+                  </a>
+                  <a class="footer__nav-link" href="faq.html">
+                    FAQ
+                  </a>
+                </li>
+                <li class="footer__nav-item">
+                  <h5 class="footer__nav-title">
+                    Crypto Price
+                  </h5>
+                  <a class="footer__nav-link" href="#">
+                    Bitcoin Price
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    Ethereum Price
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    BNB Price
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    DogeCoin Price
+                  </a>
+                  <a class="footer__nav-link" href="#">
+                    Shiba Inu Price
+                  </a>
+                </li>
+                <li class="footer__nav-item">
+                  <h5 class="footer__nav-title">
+                    Pricing
+                  </h5>
+                  <a class="footer__nav-link" href="pricing.html">
+                    Free basic
+                  </a>
+                  <a class="footer__nav-link" href="pricing.html">
+                    Free middle
+                  </a>
+                  <a class="footer__nav-link" href="pricing.html">
+                    Premium
+                  </a>
+                </li>
+                <li class="footer__nav-item">
+                  <h5 class="footer__nav-title">
+                    Donate Us
+                  </h5>
+                  <a class="footer__nav-link" href="donate.html">
+                    Bitcoin (BTC)
+                  </a>
+                  <a class="footer__nav-link" href="donate.html">
+                    Ethereum (ETH)
+                  </a>
+                  <a class="footer__nav-link" href="donate.html">
+                    Binance Coin (BNB)
+                  </a>
+                  <a class="footer__nav-link" href="donate.html">
+                    Dogecoin (DOGE)
+                  </a>
+                  <a class="footer__nav-link" href="donate.html">
+                    Shiba Inu (SHIB)
+                  </a>
+                  <a class="footer__nav-link" href="donate.html">
+                    TRON (TRX)
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <div class="container">
+          <a class="footer__copyright-link" href="#">
+            © 2022 www.cryptoglobaltrend.com All Rights Reserved.
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <div class="reg popup__bg popup__bg--reg">
+    <form class="reg__form popup popup--reg">
+      <div class="reg__top">
+        <img src="images/logo-short.svg" alt="">
+      </div>
+      <div class="reg__inner">
+        <div class="reg__title">
+          <div class="reg__title-text reg__title-text--disabled close-popup--reg open-popup--log">
+            Log in
+          </div>
+          <div class="reg__title-text reg__title-text--active">
+            <span>Sign </span>Up
+          </div>
+        </div>
+        <input class="reg__input" type="email" placeholder="E-mail">
+        <input class="reg__input" type="password" placeholder="Password">
+        <label class="reg__label">
+          <input class="reg__label-checkbox" type="checkbox">
+          <p class="reg__label-text">
+            I agree to receivee marketing updates from CGT
+          </p>
+        </label>
+        <button class="reg__button" type="submit">
+          Create an account
+        </button>
+        <p class="reg__text">
+          Connect with
+        </p>
+        <div class="reg__connect">
+          <button class="reg__connect-button reg__connect-button--red">
+            <p class="reg__connect-text reg__connect-text--red">
+              Continue with Google
+            </p>
+          </button>
+          <button class="reg__connect-button reg__connect-button--oceanblue">
+            <p class="reg__connect-text  reg__connect-text--oceanblue">
+              Continue with Twitter
+            </p>
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+  <div class="reg popup__bg popup__bg--log">
+    <form class="reg__form popup popup--log">
+      <div class="reg__top">
+        <img src="images/logo-short.svg" alt="">
+      </div>
+      <div class="reg__inner">
+        <div class="reg__title">
+          <div class="reg__title-text reg__title-text--active--log reg__title-text--active">
+            <span>Log </span>in
+          </div>
+          <div
+            class="reg__title-text reg__title-text--disabled--log reg__title-text--disabled close-popup--log--1 open-popup--reg">
+            Sign Up
+          </div>
+        </div>
+        <input class="reg__input" type="email" placeholder="E-mail">
+        <div class="reg__input-inner">
+          <input class="reg__input reg__input--pass" type="password" placeholder="Password">
+          <div class="reg__input-show">
+            <img src="images/show-pass.svg" alt="">
+          </div>
+        </div>
+        <div class="reg__forgot close-popup--log--2 open-popup--forgot">
+          Forgot password?
+        </div>
+        <button class="reg__button" type="submit">
+          Log in
+        </button>
+        <p class="reg__text">
+          Connect with
+        </p>
+        <div class="reg__connect">
+          <button class="reg__connect-button reg__connect-button--red">
+            <p class="reg__connect-text reg__connect-text--red">
+              Continue with Google
+            </p>
+          </button>
+          <button class="reg__connect-button reg__connect-button--oceanblue">
+            <p class="reg__connect-text  reg__connect-text--oceanblue">
+              Continue with Twitter
+            </p>
+          </button>
+        </div>
+        <div class="reg__redirect">
+          <p>Registration confirmation will be emailed to you</p>
+          <button class="reg__redirect-btn close-popup--log open-popup--reg">
+            Register
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+  <div class="reg popup__bg popup__bg--forgot">
+    <form class="reg__form popup popup--forgot">
+      <div class="reg__top">
+        <img src="images/logo-short.svg" alt="">
+      </div>
+      <div class="reg__inner">
+        <div class="reg__title">
+          <div class="reg__title-text reg__title-text--active--log reg__title-text--active">
+            <span>Log </span>in
+          </div>
+          <div
+            class="reg__title-text reg__title-text--disabled--log reg__title-text--disabled close-popup--forgot open-popup--reg">
+            Sign Up
+          </div>
+        </div>
+        <h1 class="reg__headline">
+          Forget password
+        </h1>
+        <p class="reg__subtext">
+          Enter your email below, you will receive an email with instructions on how to reset your password in a few
+          minutes. You
+          can also set a new password if you’ve never set one before.
+        </p>
+        <input class="reg__input reg__input--mb" type="email" placeholder="Enter your email address...">
+        <button class="reg__button" type="submit">
+          Send instruction
+        </button>
+      </div>
+    </form>
+  </div>
+  <div class="transaction transaction__buy">
+    <div class="transaction__inner transaction__inner-buy">
+      <div class="transaction__top">
+        <h1 class="transaction__title">
+          Add Transaction
+        </h1>
+        <button class="transaction__close transaction__close-buy">
+          <img src="images/table-close.svg" alt="">
+        </button>
+      </div>
+      <div class="transaction__link-box">
+        <button class="transaction__link transaction__link--active">Buy</button>
+        <button class="transaction__link transaction__close-buy--2 transaction__open-sell">Sell</button>
+        <button class="transaction__link transaction__close-buy--3 transaction__open-transfer">Transfer</button>
+      </div>
+      <div class="custom-select">
+        <select>
+          <option value="0">Trust wallet token TWT</option>
+          <option value="1">Trust wallet token TWT</option>
+          <option value="2">Trust wallet token TWT</option>
+          <option value="3">Trust wallet token TWT</option>
+          <option value="4">Trust wallet token TWT</option>
+          <option value="5">Trust wallet token TWT</option>
+          <option value="6">Trust wallet token TWT</option>
+          <option value="7">Trust wallet token TWT</option>
+          <option value="8">Trust wallet token TWT</option>
+          <option value="9">Trust wallet token TWT</option>
+          <option value="10">Trust wallet token TWT</option>
+          <option value="11">Trust wallet token TWT</option>
+          <option value="12">Trust wallet token TWT</option>
+        </select>
+      </div>
+      <div class="transaction__box">
+        <div class="transaction__box-item">
+          <div class="transaction__text">
+            Quanity
+          </div>
+          <div class="transaction__input-wrapper">
+            <input class="transaction__input" type="number" value="0.00">
+          </div>
+        </div>
+        <div class="transaction__box-item">
+          <div class="transaction__text">
+            Price Per Coin
+          </div>
+          <div class="transaction__input-wrapper">
+            <input class="transaction__input" type="number" value="0.00">
+          </div>
+        </div>
+      </div>
+      <div class="transaction__total">
+        <div class="transaction__total-text">Total spent</div>
+        <p class="transaction__total-quan">0.00</p>
+      </div>
+      <button class="transaction__button">
+        Add Transaction
+      </button>
+    </div>
+  </div>
+  <div class="transaction transaction__sell">
+    <div class="transaction__inner transaction__inner-sell">
+      <div class="transaction__top">
+        <h1 class="transaction__title">
+          Add Transaction
+        </h1>
+        <button class="transaction__close-sell transaction__close">
+          <img src="images/table-close.svg" alt="">
+        </button>
+      </div>
+      <div class="transaction__link-box">
+        <button class="transaction__link transaction__close-sell--2 transaction__open-buy">Buy</button>
+        <button class="transaction__link transaction__link--active">Sell</button>
+        <button class="transaction__link transaction__close-sell--3 transaction__open-transfer">Transfer</button>
+      </div>
+      <div class="custom-select">
+        <select>
+          <option value="0">Trust wallet token TWT</option>
+          <option value="1">Trust wallet token TWT</option>
+          <option value="2">Trust wallet token TWT</option>
+          <option value="3">Trust wallet token TWT</option>
+          <option value="4">Trust wallet token TWT</option>
+          <option value="5">Trust wallet token TWT</option>
+          <option value="6">Trust wallet token TWT</option>
+          <option value="7">Trust wallet token TWT</option>
+          <option value="8">Trust wallet token TWT</option>
+          <option value="9">Trust wallet token TWT</option>
+          <option value="10">Trust wallet token TWT</option>
+          <option value="11">Trust wallet token TWT</option>
+          <option value="12">Trust wallet token TWT</option>
+        </select>
+      </div>
+      <div class="transaction__box">
+        <div class="transaction__box-item">
+          <div class="transaction__text">
+            Quanity
+          </div>
+          <div class="transaction__input-wrapper">
+            <input class="transaction__input" type="number" value="0.00">
+          </div>
+        </div>
+        <div class="transaction__box-item">
+          <div class="transaction__text">
+            Price Per Coin
+          </div>
+          <div class="transaction__input-wrapper">
+            <input class="transaction__input" type="number" value="0.00">
+          </div>
+        </div>
+      </div>
+      <div class="transaction__total">
+        <div class="transaction__total-text">Total spent</div>
+        <p class="transaction__total-quan">0.00</p>
+      </div>
+      <button class="transaction__button">
+        Add Transaction
+      </button>
+    </div>
+  </div>
+  <div class="transaction transaction__transfer">
+    <div class="transaction__inner transaction__inner-transfer">
+      <div class="transaction__top">
+        <h1 class="transaction__title">
+          Add Transaction
+        </h1>
+        <button class="transaction__close-transfer transaction__close">
+          <img src="images/table-close.svg" alt="">
+        </button>
+      </div>
+      <div class="transaction__link-box">
+        <button class="transaction__link transaction__close-transfer--2 transaction__open-buy">Buy</button>
+        <button class="transaction__link transaction__close-transfer--3 transaction__open-sell">Sell</button>
+        <button class="transaction__link transaction__link--active">Transfer</button>
+      </div>
+      <div class="custom-select">
+        <select>
+          <option value="0">Trust wallet token TWT</option>
+          <option value="1">Trust wallet token TWT</option>
+          <option value="2">Trust wallet token TWT</option>
+          <option value="3">Trust wallet token TWT</option>
+          <option value="4">Trust wallet token TWT</option>
+          <option value="5">Trust wallet token TWT</option>
+          <option value="6">Trust wallet token TWT</option>
+          <option value="7">Trust wallet token TWT</option>
+          <option value="8">Trust wallet token TWT</option>
+          <option value="9">Trust wallet token TWT</option>
+          <option value="10">Trust wallet token TWT</option>
+          <option value="11">Trust wallet token TWT</option>
+          <option value="12">Trust wallet token TWT</option>
+        </select>
+      </div>
+      <div class="transaction__text">
+        Transfer
+      </div>
+      <div class="custom-select custom-select-transfer">
+        <select>
+          <option value="0">Transfer in</option>
+          <option value="1">Transfer in</option>
+          <option value="2">Transfer in</option>
+        </select>
+      </div>
+      <div class="transaction__text">
+        Quanity
+      </div>
+      <div class="transaction__input-wrapper transaction__input-wrapper--transfer">
+        <input class="transaction__input" type="number" value="0.00">
+      </div>
+      <button class="transaction__button">
+        Add Transaction
+      </button>
+    </div>
+  </div>
+  <script src="js/main.min.js"></script>
+  <script src="js/gauge.js"></script>
+</body>
+
+</html>
